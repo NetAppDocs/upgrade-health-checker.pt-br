@@ -406,6 +406,10 @@
   <block id="273251dcc234403d19bf0e1b8a9c54c2" category="paragraph">Esta atualização adiciona diversas melhorias à avaliação de risco da versão de destino, aos detalhes do relatório, à seleção da versão recomendada do ONTAP e às recomendações de firmware.</block>
   <block id="e8f602fbb5275e969de02c4ff90239cc" category="list-text">A avaliação do UHC agora avalia os riscos do ONTAP em relação à versão de destino.</block>
   <block id="3c352be1f1f9a774d8de0a66650f2a00" category="list-text">Os relatórios agora incluem IDs de CVE, pontuações CVSS e versões de correção recomendadas.</block>
-  <block id="fe6994d091ee557d1bc609b9f347f0e5" category="list-text">O UHC agora suporta a seleção automática da versão do ONTAP usando o<block ref="1bd361f49e949b9f207ae59725d3ed48" prefix=" " category="inline-code"></block> parâmetro ou no<block ref="259fe82e12a866f01123927480c7851b" prefix=" " category="inline-code"></block> arquivo.</block>
   <block id="5ffdabc76a252a34c19dc9bbdcd1ff5b" category="list-text">Os relatórios agora incluem versões de firmware recomendadas.</block>
+  <block id="6b3529a2a10bfee089b3f638467b7e2b" category="section-title">28 de outubro de 2026</block>
+  <block id="325e52854858e04755ae213c8d115dea" category="paragraph">Esta atualização adiciona a capacidade de selecionar automaticamente a versão de patch mais recente do ONTAP e lista as versões de upgrade do ONTAP HotFix compatíveis no relatório.</block>
+  <block id="428497b30d56e595e7b8a586873571fc" category="list-text">Permite selecionar automaticamente a versão de patch mais recente do ONTAP usando<block ref="e32d3e545f4ee67e40af7936e4051a3e" prefix=" " category="inline-code"></block> ou usando o<block ref="259fe82e12a866f01123927480c7851b" prefix=" " category="inline-code"></block> arquivo.</block>
+  <block id="56d532fa14adf0150f0553c398ba85a1" category="list-text">As versões de atualização do ONTAP HotFix compatíveis agora estão listadas no relatório.</block>
+  <block id="b8c3d27a6b7a61bca4f7cf2ed9d3bdcd" category="list-text">O UHC agora oferece suporte à seleção automática da versão recomendada do ONTAP usando o parâmetro<block ref="1bd361f49e949b9f207ae59725d3ed48" prefix=" " category="inline-code"></block> ou no arquivo<block ref="259fe82e12a866f01123927480c7851b" prefix=" " category="inline-code"></block>.</block>
 </blocks>
