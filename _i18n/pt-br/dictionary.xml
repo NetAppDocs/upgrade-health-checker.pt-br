@@ -412,4 +412,8 @@
   <block id="428497b30d56e595e7b8a586873571fc" category="list-text">Permite selecionar automaticamente a versão de patch mais recente do ONTAP usando<block ref="e32d3e545f4ee67e40af7936e4051a3e" prefix=" " category="inline-code"></block> ou usando o<block ref="259fe82e12a866f01123927480c7851b" prefix=" " category="inline-code"></block> arquivo.</block>
   <block id="56d532fa14adf0150f0553c398ba85a1" category="list-text">As versões de atualização do ONTAP HotFix compatíveis agora estão listadas no relatório.</block>
   <block id="b8c3d27a6b7a61bca4f7cf2ed9d3bdcd" category="list-text">O UHC agora oferece suporte à seleção automática da versão recomendada do ONTAP usando o parâmetro<block ref="1bd361f49e949b9f207ae59725d3ed48" prefix=" " category="inline-code"></block> ou no arquivo<block ref="259fe82e12a866f01123927480c7851b" prefix=" " category="inline-code"></block>.</block>
+  <block id="d02493941160acc73e12773f810e6b13" category="section-title">19 de novembro de 2026</block>
+  <block id="a80c4b609d83b206bc9be17575c1ce85" category="paragraph">Esta atualização aprimora o relatório HTML com detalhes de CVE e oferece melhorias significativas de desempenho.</block>
+  <block id="9e21447338c663ba6a8f107a6db2e8a5" category="list-text">O relatório HTML agora exibe a versão recomendada e a gravidade para cada CVE.</block>
+  <block id="6be5d7a0eb5b4022c1b6443c38d7004c" category="list-text">As melhorias de desempenho reduzem significativamente o consumo de memória, armazenamento e tempo de execução do UHC.</block>
 </blocks>
